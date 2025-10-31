@@ -1,0 +1,41 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+.mypy_cache/
+.pytype/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors
+.vscode/
+.idea/
+
+# Byte-compiled / optimized / DLL files
+*.class
+
+# Coverage
+.coverage
+htmlcov/
+
+# Cache
+.cache/
+
+# Logs
+*.log
+
+# Misc
+*.swp
+*.swo

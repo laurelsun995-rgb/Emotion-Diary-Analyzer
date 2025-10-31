@@ -1,0 +1,3 @@
+happy,joyful,excited,satisfied,calm,relaxed,confident,optimistic,grateful,love
+sad,frustrated,anxious,angry,disappointed,lonely,afraid,nervous,tired,stressed
+neutral,thoughtful,focused,bored,confused,hesitant,curious,expectant,peaceful,composed
